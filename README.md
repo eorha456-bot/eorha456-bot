@@ -4,16 +4,16 @@
 
 <p>
   <a href="https://factoryflow-web.onrender.com">
-    <img src="https://img.shields.io/badge/FactoryFlow_MES-Live_Demo-2563EB?style=for-the-badge&logo=render&logoColor=white" alt="FactoryFlow Live" />
+    <img src="https://img.shields.io/badge/FactoryFlow-2563EB?style=for-the-badge&logo=render&logoColor=white" alt="FactoryFlow" />
   </a>
   <a href="https://makerlink.onrender.com">
-    <img src="https://img.shields.io/badge/MakerLink_B2B-Live_Demo-059669?style=for-the-badge&logo=render&logoColor=white" alt="MakerLink Live" />
+    <img src="https://img.shields.io/badge/MakerLink-059669?style=for-the-badge&logo=render&logoColor=white" alt="MakerLink" />
   </a>
   <a href="https://cammarket.up.railway.app">
-    <img src="https://img.shields.io/badge/Campus_ReMarket-Live_Demo-7C3AED?style=for-the-badge&logo=railway&logoColor=white" alt="Campus ReMarket Live" />
+    <img src="https://img.shields.io/badge/Campus_ReMarket-7C3AED?style=for-the-badge&logo=railway&logoColor=white" alt="Campus ReMarket" />
   </a>
   <a href="mailto:eorha456@gmail.com">
-    <img src="https://img.shields.io/badge/Email-eorha456@gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/eorha456@gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -36,7 +36,7 @@ public class LGB {
 ```
 
 - **제조업 실무 경험 (약 3년)**: 종이 작업지시서와 수기 엑셀로 재고·생산을 관리할 때 생기는 오차와 소통 지연을 현장에서 직접 겪었습니다.
-- **문제 해결 중심의 개발**: 단순히 화면을 만드는 것보다 *"현장에서 실제로 실수를 줄이고 편하게 쓸 수 있는가"*를 먼저 고민합니다.
+- **문제 해결 중심의 개발**: 단순히 화면을 만드는 것보다 <em>"현장에서 실제로 실수를 줄이고 편하게 쓸 수 있는가"</em>를 먼저 고민합니다.
 - **AI 도구와의 실용적 협업**: 요구사항을 명확히 정의하고, AI 개발 도구와 협업해 빠르게 구현한 뒤 직접 테스트하고 실제 웹 서비스로 배포·검증하며 성장하고 있습니다.
 - **관심 분야**: Java · Spring Boot 기반 웹 백엔드, 데이터베이스 설계, 제조업 현장과 IT를 연결하는 ERP · MES · B2B 시스템
 

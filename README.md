@@ -1,87 +1,116 @@
-# LGB
-**Field-to-Web Developer** · 제조업 3년 현장 경험을 웹 서비스로 풀어냅니다.
+# 👋 안녕하세요, 현장의 문제를 웹으로 푸는 개발자 LGB입니다
 
-> 종이 작업지시서와 수기 엑셀의 불편함을 직접 기획하고, 실제 동작하는 웹 서비스로 배포·검증합니다.
+**제조업 3년 현장 실무 × Java · Spring Boot 웹 개발**  
+현장에서 실제로 실수를 줄이고 편하게 쓸 수 있는 소프트웨어를 만듭니다.
 
-[![FactoryFlow](https://img.shields.io/badge/FactoryFlow-Live-111827?style=flat-square&logo=render&logoColor=white)](https://factoryflow-web.onrender.com)
-[![MakerLink](https://img.shields.io/badge/MakerLink-Live-111827?style=flat-square&logo=render&logoColor=white)](https://makerlink.onrender.com)
-[![Campus ReMarket](https://img.shields.io/badge/Campus_ReMarket-Live-111827?style=flat-square&logo=railway&logoColor=white)](https://cammarket.up.railway.app)
-[![Email](https://img.shields.io/badge/Email-eorha456@gmail.com-4B5563?style=flat-square&logo=gmail&logoColor=white)](mailto:eorha456@gmail.com)
+<p>
+  <a href="https://factoryflow-web.onrender.com">
+    <img src="https://img.shields.io/badge/FactoryFlow_MES-Live_Demo-2563EB?style=for-the-badge&logo=render&logoColor=white" alt="FactoryFlow Live" />
+  </a>
+  <a href="https://makerlink.onrender.com">
+    <img src="https://img.shields.io/badge/MakerLink_B2B-Live_Demo-059669?style=for-the-badge&logo=render&logoColor=white" alt="MakerLink Live" />
+  </a>
+  <a href="https://cammarket.up.railway.app">
+    <img src="https://img.shields.io/badge/Campus_ReMarket-Live_Demo-7C3AED?style=for-the-badge&logo=railway&logoColor=white" alt="Campus ReMarket Live" />
+  </a>
+  <a href="mailto:eorha456@gmail.com">
+    <img src="https://img.shields.io/badge/Email-eorha456@gmail.com-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-### Projects
+### 💻 About Me
+
+```java
+@Developer(domain = "Manufacturing -> Web")
+public class LGB {
+
+    private final String experience = "제조업 현장 실무 3년 (종이 작업지시서 · 수기 엑셀 개선)";
+    private final String focus      = "Java · Spring Boot 백엔드 & 실용적 문제 해결";
+    private final String[] coreTech = {"Java", "Spring Boot", "MySQL", "React", "Docker"};
+
+    public String mission() {
+        return "현장의 불편함을 직접 기획하고, 실제 동작하는 웹 서비스로 검증합니다.";
+    }
+}
+```
+
+---
+
+### 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>FactoryFlow <sub>개인</sub></h4>
+      <h3>🏭 FactoryFlow &nbsp;<img src="https://img.shields.io/badge/Personal-2563EB?style=flat-square" align="absmiddle" /></h3>
       <p><b>골판지 상자 제조 현장용 Mini MES</b></p>
       <p>
         <a href="https://factoryflow-web.onrender.com">
-          <img src="https://img.shields.io/badge/Live-111827?style=flat-square&logo=render&logoColor=white" />
+          <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=render&logoColor=white" />
         </a>
         <a href="https://github.com/eorha456-bot/factoryflow-mes">
-          <img src="https://img.shields.io/badge/Code-4B5563?style=flat-square&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white" />
         </a>
       </p>
       <ul>
-        <li>생산 입력 시 원재료 자동 차감 및 완제품 자동 증가</li>
-        <li>자재 부족 시 저장 차단 + 실시간 관제 대시보드</li>
-        <li>현장 작업자용 고대비 터치 모드 및 권한 분리</li>
+        <li><b>재고 연동</b>: 생산 입력 시 원재료 자동 차감</li>
+        <li><b>오류 방지</b>: 자재 부족 차단 · 실시간 관제</li>
+        <li><b>현장 UX</b>: 고대비 터치 모드 · 권한 분리</li>
       </ul>
-      <sub><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>React</code> <code>Docker</code></sub>
+      <p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>React</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>MakerLink <sub>개인</sub></h4>
-      <p><b>제조 자재·부품 규격 기반 B2B 매칭 플랫폼</b></p>
+      <h3>🔗 MakerLink &nbsp;<img src="https://img.shields.io/badge/Personal-059669?style=flat-square" align="absmiddle" /></h3>
+      <p><b>제조 자재·부품 규격 기반 B2B 매칭</b></p>
       <p>
         <a href="https://makerlink.onrender.com">
-          <img src="https://img.shields.io/badge/Live-111827?style=flat-square&logo=render&logoColor=white" />
+          <img src="https://img.shields.io/badge/Live_Demo-059669?style=flat-square&logo=render&logoColor=white" />
         </a>
         <a href="#">
-          <img src="https://img.shields.io/badge/Code-4B5563?style=flat-square&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white" />
         </a>
       </p>
       <ul>
-        <li>규격·수량·납기 중심의 구조화된 자재 매칭 피드</li>
-        <li>제조사-공급사 간 빠른 탐색을 돕는 직관적 UI</li>
-        <li>Render 클라우드 상시 체험 환경 구축</li>
+        <li><b>스펙 피드</b>: 규격·수량·납기 중심 매칭</li>
+        <li><b>빠른 탐색</b>: 제조사-공급사 연결 특화 UI</li>
+        <li><b>실배포</b>: Render 클라우드 상시 체험 환경</li>
       </ul>
-      <sub><code>React</code> <code>Vite</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code></sub>
+      <p><code>React</code> <code>Vite</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>Campus ReMarket <sub>팀 프로젝트 · 조장</sub></h4>
+      <h3>🎓 Campus ReMarket &nbsp;<img src="https://img.shields.io/badge/Team_·_Leader-7C3AED?style=flat-square" align="absmiddle" /></h3>
       <p><b>대학생 중고거래 플랫폼 확장 및 클라우드 실배포</b></p>
       <p>
         <a href="https://cammarket.up.railway.app">
-          <img src="https://img.shields.io/badge/Live-111827?style=flat-square&logo=railway&logoColor=white" />
+          <img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=railway&logoColor=white" />
         </a>
         <a href="https://github.com/eorha456-bot/Campus-Remarket">
-          <img src="https://img.shields.io/badge/Code-4B5563?style=flat-square&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white" />
         </a>
       </p>
       <ul>
-        <li><b>팀 리딩 및 통합</b>: 4인 팀 기획 조율, 역할 분배, 프론트엔드·백엔드·DB 통합 및 Railway 배포</li>
-        <li><b>신뢰도·편의 기능</b>: 사용자 매너 지표 구조·로직 설계 및 리뷰 기반 AI 요약 기능 구현</li>
+        <li><b>팀 리딩 &amp; 배포</b>: 4인 팀 기획 조율, 역할 분배, 프론트·백엔드·DB 통합 및 Railway 실배포</li>
+        <li><b>핵심 기능 구현</b>: 사용자 매너 지표 구조·로직 설계 및 리뷰 기반 AI 요약 기능 개발</li>
       </ul>
-      <sub><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>Railway</code> <code>GitHub</code></sub>
+      <p><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>Railway</code> <code>GitHub</code></p>
     </td>
   </tr>
 </table>
 
-> **체험 안내**  
-> - **Render 무료 서버**(FactoryFlow, MakerLink)는 절전 해제로 최초 접속 시 30~50초 소요될 수 있습니다.  
-> - **FactoryFlow 테스트 계정**: 관리자 `admin` / `admin1234` · 작업자 `worker` / `worker1234` *(원클릭 입력 지원)*
+> [!NOTE]
+> **서비스 체험 안내**
+> - **Render 무료 서버**(FactoryFlow, MakerLink)는 절전 해제로 최초 접속 시 30~50초 소요될 수 있습니다.
+> - **FactoryFlow 체험 계정**: 관리자 `admin` / `admin1234` · 작업자 `worker` / `worker1234` *(원클릭 로그인 지원)*
 
 ---
 
-### Field to Web
+### 💡 Field to Web
 
 <details>
-<summary><b>제조업 3년 실무 불편함 → 웹 기능 해결 과정 보기</b></summary>
+<summary><b>제조업 3년 실무 불편함 → 웹 기능 해결 과정 보기 (클릭)</b></summary>
 <br>
 
 | 제조 현장에서 겪었던 불편함 | 직접 담아낸 해결 방법 |
@@ -96,13 +125,16 @@
 
 ---
 
-### Tech Stack
+### 🛠 Tech Stack
 
-| | |
-| :--- | :--- |
-| **Core** | ![Core](https://skillicons.dev/icons?i=java,spring,mysql,react,vite,docker,git,github&perline=8) |
-| **Sub** | ![Sub](https://skillicons.dev/icons?i=html,css,js,python,nodejs,flutter,sqlite,idea,vscode&perline=9) |
+**Core** *(실제 프로젝트 구현 · 배포)*  
+![Core](https://skillicons.dev/icons?i=java,spring,mysql,react,vite,docker,git,github&perline=8)
+
+**Experienced** *(학습 · 협업 도구)*  
+![Sub](https://skillicons.dev/icons?i=html,css,js,python,nodejs,flutter,sqlite,idea,vscode&perline=9)
 
 ---
 
-<sub>Understanding the field. Building practical software.</sub>
+<p align="center">
+  <sub>Understanding the field. Building practical software.</sub>
+</p>

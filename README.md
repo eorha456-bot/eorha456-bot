@@ -1,84 +1,107 @@
-# 안녕하세요, 현장의 문제를 웹으로 풀어내는 개발자 LGB입니다.
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:0F766E&height=170&section=header&text=LGB%20%7C%20Field-to-Web%20Dev&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=제조업%203년%20현장%20경험을%20웹%20서비스로%20풀어냅니다&descAlignY=63&descSize=15)
 
-> **제조업 현장에서 약 3년간 근무하며 겪은 불편함을, 직접 기획하고 검증한 웹 서비스로 해결하고 있습니다.**
+<div align="center">
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-FactoryFlow_MES-2563EB?style=for-the-badge&logo=render&logoColor=white)](https://factoryflow-web.onrender.com)
-[![GitHub](https://img.shields.io/badge/FactoryFlow_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eorha456-bot/factoryflow-mes)
-[![Email](https://img.shields.io/badge/Email-eorha456@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eorha456@gmail.com)
+[![FactoryFlow](https://img.shields.io/badge/LIVE-FactoryFlow-2563EB?style=for-the-badge&logo=render&logoColor=white)](https://factoryflow-web.onrender.com)
+[![MakerLink](https://img.shields.io/badge/LIVE-MakerLink-0F766E?style=for-the-badge&logo=render&logoColor=white)](https://makerlink.onrender.com)
+[![Campus ReMarket](https://img.shields.io/badge/LIVE-Campus_ReMarket-7C3AED?style=for-the-badge&logo=railway&logoColor=white)](https://cammarket.up.railway.app)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eorha456@gmail.com)
 
----
-
-## 👋 About Me
-
-- **제조업 실무 경험 (약 3년)**: 종이 작업지시서와 수기 엑셀로 재고·생산을 관리할 때 생기는 오차와 소통 지연을 현장에서 직접 겪었습니다.
-- **문제 해결 중심의 개발**: 단순히 화면을 만드는 것보다 *"현장에서 실제로 실수를 줄이고 편하게 쓸 수 있는가"*를 먼저 고민합니다.
-- **AI 도구와의 실용적 협업**: 요구사항을 명확히 정의하고, AI 개발 도구와 협업해 빠르게 구현한 뒤 직접 테스트하고 실제 웹 서비스로 배포·검증하며 성장하고 있습니다.
-- **관심 분야**: Java · Spring Boot 기반 웹 백엔드, 데이터베이스 설계, 제조업 현장과 IT를 연결하는 ERP · MES 시스템
+</div>
 
 ---
 
-## 💡 현장 경험을 이렇게 기능으로 옮겼습니다
+### 🚀 Featured Projects
 
-| 제조 현장에서 겪었던 불편함 | FactoryFlow에 직접 담아낸 해결 방법 |
-|---|---|
-| 상자를 생산하고 원단 차감을 깜빡해 장부와 실제 재고가 어긋남 | **생산 수량만 입력하면 원재료 자동 차감 + 완제품 자동 증가** |
-| 자재가 부족한데도 입력이 되어 재고가 마이너스로 꼬임 | **소모량 실시간 미리보기 + 자재 부족 시 저장 원천 차단** |
-| 설비 고장·원단 부족으로 멈춘 작업에 실수로 실적이 입력됨 | **원터치 '일시정지' 사유 기록 + 정지 중 실적 입력 차단** |
-| 장갑을 낀 현장 작업자가 작은 버튼을 누르기 불편함 | **큰 버튼·고대비 '현장 터치 모드' + 실수 방지 확인 창** |
-| 작업자가 실수로 품목 정보나 재고 수량을 잘못 건드릴 위험 | **관리자 / 현장 작업자 로그인 권한 분리** |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏭 FactoryFlow <small>(개인)</small></h3>
+      <p><b>골판지 상자 제조 현장용 Mini MES</b></p>
+      <p>
+        <a href="https://factoryflow-web.onrender.com">
+          <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=render&logoColor=white" />
+        </a>
+        <a href="https://github.com/eorha456-bot/factoryflow-mes">
+          <img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li>생산 입력 시 원재료 자동 차감 & 완제품 자동 증가</li>
+        <li>자재 부족 시 저장 원천 차단 + 실시간 관제 대시보드</li>
+        <li>현장 작업자용 고대비 터치 모드 & 권한 분리</li>
+      </ul>
+      <sub><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>React</code> <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 MakerLink <small>(개인)</small></h3>
+      <p><b>제조 자재·부품 규격 기반 B2B 매칭 플랫폼</b></p>
+      <p>
+        <a href="https://makerlink.onrender.com">
+          <img src="https://img.shields.io/badge/Live_Demo-0F766E?style=flat-square&logo=render&logoColor=white" />
+        </a>
+        <a href="#">
+          <img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li>규격·수량·납기 중심의 구조화된 자재 매칭 피드</li>
+        <li>제조사-공급사 간 빠른 탐색을 돕는 직관적 UI</li>
+        <li>Render 클라우드 상시 체험 환경 구축</li>
+      </ul>
+      <sub><code>React</code> <code>Vite</code> <code>Java</code> <code>Spring Boot</code> <code>MySQL</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🎓 Campus ReMarket <small>(팀 프로젝트 · 조장)</small></h3>
+      <p><b>대학생 중고거래 플랫폼 확장 및 실배포 프로젝트</b></p>
+      <p>
+        <a href="https://cammarket.up.railway.app">
+          <img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=railway&logoColor=white" />
+        </a>
+        <a href="https://github.com/eorha456-bot/Campus-Remarket">
+          <img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>팀 리딩 및 통합</b>: 4인 팀 기획 조율, 역할 분배, 프론트엔드·백엔드·DB 통합 및 Railway 배포</li>
+        <li><b>신뢰도·편의 기능</b>: 사용자 매너 지표 구조 및 로직 설계, 사용자 리뷰 기반 AI 요약 기능 구현</li>
+      </ul>
+      <sub><code>Java</code> <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>Railway</code> <code>GitHub</code></sub>
+    </td>
+  </tr>
+</table>
+
+> 💡 **체험 안내**  
+> - **Render 무료 서버**(FactoryFlow, MakerLink)는 절전 해제로 최초 접속 시 30~50초 소요될 수 있습니다.  
+> - **FactoryFlow 체험 계정**: 관리자(`admin` / `admin1234`) · 작업자(`worker` / `worker1234`)
 
 ---
 
-## 🚀 Projects
+### 💡 현장 경험을 이렇게 기능으로 옮겼습니다
 
-### 1. FactoryFlow — 골판지 상자 제조 현장용 Mini MES
-**개인 프로젝트 (기획 · 설계 · 구현 · 테스트 · 클라우드 실배포)**
+<details>
+<summary><b>제조업 3년 실무 불편함 → 웹 기능 해결 과정 보기 (클릭)</b></summary>
+<br>
 
-수기 장부와 엑셀로 관리하던 소규모 골판지 상자 공장의 **품목 · 거래처 · 자재소요량(BOM) · 작업지시 · 생산실적 · 재고 입출고**를 하나로 통합한 웹 시스템입니다.
+| 제조 현장에서 겪었던 불편함 | 직접 담아낸 해결 방법 |
+| :--- | :--- |
+| 원단 차감을 깜빡해 장부와 실제 재고가 어긋남 | **생산 수량 입력 시 원재료 자동 차감 + 완제품 증가** |
+| 자재가 부족한데도 입력되어 재고가 마이너스로 꼬임 | **소모량 실시간 미리보기 + 자재 부족 시 저장 차단** |
+| 설비 고장으로 멈춘 작업에 실수로 실적이 입력됨 | **원터치 일시정지 사유 기록 + 정지 중 입력 차단** |
+| 장갑 낀 작업자가 작은 버튼을 누르기 불편함 | **고대비 현장 터치 모드 + 실수 방지 확인 창** |
 
-- 🔗 **실시간 체험**: [https://factoryflow-web.onrender.com](https://factoryflow-web.onrender.com) *(무료 서버 절전 해제로 최초 접속 시 30~50초 소요될 수 있습니다)*
-- 📂 **저장소**: [factoryflow-mes](https://github.com/eorha456-bot/factoryflow-mes)
-- 🔑 **체험 계정**: 관리자(`admin` / `admin1234`, 전체 기능) · 작업자(`worker` / `worker1234`, 현장 실적·입출고) — *로그인 화면 원클릭 입력 지원*
-
-**주요 구현 및 검증 내용**
-- **생산·재고 자동 연동**: 생산실적(양품·불량)을 등록하면 필요한 원재료 차감, 완제품 증가, 수불 이력 기록이 한 번에 처리되고 자재 부족 시 자동 취소
-- **실시간 관제 대시보드**: 일시정지 작업·안전재고 미만 경고 배너, 최근 7일 생산량·불량률 추이 차트, 엑셀(CSV) 한글 깨짐 없는 다운로드
-- **권한 분리 & 안정성 검증**: 관리자/작업자 로그인 분리, 64개 자동 검사 통과 및 코드 수정 시 자동 검증 설정 완료
-- **영구 무료 실배포**: 무료 클라우드(Render + TiDB Cloud)에 프론트엔드·백엔드·DB를 직접 연결해 상시 체험 가능
-
-`Java` `Spring Boot` `MySQL` `React` `Vite` `Docker` `GitHub Actions`
+</details>
 
 ---
 
-### 2. Campus Marketplace
-**대학생 중고거래 플랫폼 확장 | 팀 프로젝트**
+### 🛠 Tech Stack
 
-대학생을 위한 중고거래 플랫폼에 신뢰도와 편의 기능을 확장한 팀 프로젝트입니다.
-
-**담당 영역**
-- 사용자 매너 지표 기능의 구조 및 로직 설계
-- 사용자 리뷰 기반 AI 요약 기능 구현
-- 팀 프로젝트 협업 및 GitHub를 활용한 버전 관리
-
-`Java` `Spring Boot` `MySQL` `Git` `GitHub`
-
----
-
-## 🛠 Tech Stack
-
-### 주로 사용하는 기술 (실제 프로젝트 구현·배포)
-![Core](https://skillicons.dev/icons?i=java,spring,mysql,react,vite,docker,git,github&perline=8)
-
-### 함께 학습·경험한 기술 및 도구
-![Sub](https://skillicons.dev/icons?i=html,css,js,python,nodejs,flutter,sqlite,idea,vscode&perline=9)
-
----
-
-## 🎯 Direction
-
-- 현장의 흐름을 이해하고, 실제 사람이 편하게 쓸 수 있는 웹 서비스를 만듭니다.
-- 기능을 구현하는 데서 멈추지 않고, **왜 이렇게 동작하는지 원리를 이해하며 직접 검증**합니다.
-- 제조업 실무 경험과 IT 기술을 연결해 실질적인 가치를 만드는 개발자로 성장하고 있습니다.
+| 구분 | 기술 및 도구 |
+| :--- | :--- |
+| **Core** | ![Core](https://skillicons.dev/icons?i=java,spring,mysql,react,vite,docker,git,github&perline=8) |
+| **Sub** | ![Sub](https://skillicons.dev/icons?i=html,css,js,python,nodejs,flutter,sqlite,idea,vscode&perline=9) |
 
 ---
 
